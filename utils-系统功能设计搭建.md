@@ -1,4 +1,4 @@
-## 功能说明
+## TODO
 - [x] **创建网站数据类型，用于数据校验**:`apps\types.py`
 - [x] **结合wsme数据校验并扩展自定义数据结构，结合signature装饰器对接口的数据进行数据校验**:`apps\types.py`
 - [x] **自定义signature装饰器，应用于view模板，校验接口传参**:`apps\utils\wsme\signature.py`
