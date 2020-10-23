@@ -1,0 +1,11 @@
+## 功能说明
+- [x] **创建网站数据类型，用于数据校验**:`apps\types.py`
+- [x] **结合wsme数据校验并扩展自定义数据结构，结合signature装饰器对接口的数据进行数据校验**:`apps\types.py`
+- [x] **自定义signature装饰器，应用于view模板，校验接口传参**:`apps\utils\wsme\signature.py`
+- [x] **自定义彩色日志系统，构建方法打印日志装饰器**:`apps\utils\log\handler.py`
+- [x] **继承rest framework框架的统一的异常处理**:`apps\utils\decorators\http.py`
+- [x] **重构django http请求方式校验，而不是再urls.py文件配置**:`apps\utils\decorators\http.py`
+- [x] 支持将用户指定url和request methods，并自动将url注册到apis连接下
+- [x] 支持对request.user校验
+- [x] 支持对jwt的token校验（jwt生辰方式见jwt登陆验证）
+    - [x] 获得token校验后会更新token，将数据插入到返回的json中
